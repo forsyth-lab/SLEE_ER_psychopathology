@@ -30,7 +30,7 @@ gish_y_gi <- read_csv("stress_er_psychopathology/gish_y_gi.csv")
 # "mh_p_ders__distract_003", "mh_p_ders__distract_004", "mh_p_ders__negscnd_003",
 # "mh_p_ders__negscnd_004", "mh_p_ders__negscnd_005","mh_p_ders__negscnd_006",
 # "mh_p_ders__negscnd_007" 
-mh_p_ders <- read_tsv('/shared/abcd-6-0-release-tabulated-prod/mh_p_ders.tsv')
+mh_p_ders <- read_csv('stress_er_psychopathology/mh_p_ders.csv')
 # problems(mh_p_ders)
 # colnames(mh_p_ders[problems(mh_p_ders)$col])
 
@@ -38,7 +38,7 @@ mh_p_ders <- read_tsv('/shared/abcd-6-0-release-tabulated-prod/mh_p_ders.tsv')
 # Note: warning will flag 6 problems total from rows 29049, 47184, 49676, 50048,
 # 54499, and 75969 from 5 total columns, none of which are bpm internalizing or
 # externalizing scores
-mh_y_bpm <- read_tsv('/shared/abcd-6-0-release-tabulated-prod/mh_y_bpm.tsv')
+mh_y_bpm <- read_csv('stress_er_psychopathology/mh_y_bpm.csv')
 # problems(mh_y_bpm)
 # unique(problems(mh_y_bpm)$row)
 # unique(problems(mh_y_bpm)$col)
@@ -49,7 +49,7 @@ mh_y_bpm <- read_tsv('/shared/abcd-6-0-release-tabulated-prod/mh_y_bpm.tsv')
 #### Longitudinal tracking data ####
 # Note: warning will flag 38 problems total from 28 rows all from column 6 ie
 # ab_g_dyn__visit_days so okay to ignore this warning
-ab_g_dyn <- read_tsv('/shared/abcd-6-0-release-tabulated-prod/ab_g_dyn.tsv')
+ab_g_dyn <- read_csv('stress_er_psychopathology/ab_g_dyn.csv')
 # problems(ab_g_dyn)
 # unique(problems(ab_g_dyn)$row)
 # unique(problems(ab_g_dyn)$col)
@@ -59,7 +59,7 @@ ab_g_dyn <- read_tsv('/shared/abcd-6-0-release-tabulated-prod/ab_g_dyn.tsv')
 #### LES for exposure to negative life events
 # Note: warning will flag 30 problems total from 7 rows and 19 columns, none of
 # which are mh_y_ple__exp__bad_count__v01 ie year 3 sum of bad events
-mh_y_ple <- read_tsv('/shared/abcd-6-0-release-tabulated-prod/mh_y_ple.tsv')
+mh_y_ple <- read_csv('stress_er_psychopathology/mh_y_ple.csv')
 # problems(mh_y_ple)
 # unique(problems(mh_y_ple)$row)
 # unique(problems(mh_y_ple)$col)
